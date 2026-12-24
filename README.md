@@ -11,7 +11,7 @@ Task2Filter — фильтрация массива по Predicate<int> с тр�
 Task3Notifications — многоадресный делегат Formatter, прямой вызов и обход GetInvocationList() через RunAll, удаление подписчика через -=.
 Перейдите в папку нужного проекта и выполните:
 
-cd Task1Calculator
+cd <Task>
 dotnet run
 
 
