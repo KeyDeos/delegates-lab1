@@ -1,0 +1,16 @@
+D:\ProjectsOfGM\DelegatesLab\bin\Debug\net11.0\DelegatesLab.exe
+D:\ProjectsOfGM\DelegatesLab\bin\Debug\net11.0\DelegatesLab.deps.json
+D:\ProjectsOfGM\DelegatesLab\bin\Debug\net11.0\DelegatesLab.runtimeconfig.json
+D:\ProjectsOfGM\DelegatesLab\bin\Debug\net11.0\DelegatesLab.runtimeconfig.dev.json
+D:\ProjectsOfGM\DelegatesLab\bin\Debug\net11.0\DelegatesLab.dll
+D:\ProjectsOfGM\DelegatesLab\bin\Debug\net11.0\DelegatesLab.pdb
+D:\ProjectsOfGM\DelegatesLab\obj\Debug\net11.0\DelegatesLab.GeneratedMSBuildEditorConfig.editorconfig
+D:\ProjectsOfGM\DelegatesLab\obj\Debug\net11.0\DelegatesLab.AssemblyInfoInputs.cache
+D:\ProjectsOfGM\DelegatesLab\obj\Debug\net11.0\DelegatesLab.AssemblyInfo.cs
+D:\ProjectsOfGM\DelegatesLab\obj\Debug\net11.0\DelegatesLab.csproj.CoreCompileInputs.cache
+D:\ProjectsOfGM\DelegatesLab\obj\Debug\net11.0\DelegatesLab.dll
+D:\ProjectsOfGM\DelegatesLab\obj\Debug\net11.0\refint\DelegatesLab.dll
+D:\ProjectsOfGM\DelegatesLab\obj\Debug\net11.0\DelegatesLab.pdb
+D:\ProjectsOfGM\DelegatesLab\obj\Debug\net11.0\DelegatesLab.genruntimeconfig.cache
+D:\ProjectsOfGM\DelegatesLab\obj\Debug\net11.0\ref\DelegatesLab.dll
+D:\ProjectsOfGM\DelegatesLab\obj\Debug\net11.0\Delegate.D665DE6D.Up2Date

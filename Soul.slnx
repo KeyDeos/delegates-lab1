@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Task1Calculator/Task1Calculator.csproj" />
+  <Project Path="Task2/Task2.csproj" />
+  <Project Path="Task3Notifications/Task3Notifications.csproj" />
+</Solution>

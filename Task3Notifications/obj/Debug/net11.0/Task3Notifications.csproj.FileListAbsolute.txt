@@ -1,0 +1,16 @@
+D:\ProjectsOfGM\Soul\Task3Notifications\bin\Debug\net11.0\Task3Notifications.exe
+D:\ProjectsOfGM\Soul\Task3Notifications\bin\Debug\net11.0\Task3Notifications.deps.json
+D:\ProjectsOfGM\Soul\Task3Notifications\bin\Debug\net11.0\Task3Notifications.runtimeconfig.json
+D:\ProjectsOfGM\Soul\Task3Notifications\bin\Debug\net11.0\Task3Notifications.runtimeconfig.dev.json
+D:\ProjectsOfGM\Soul\Task3Notifications\bin\Debug\net11.0\Task3Notifications.dll
+D:\ProjectsOfGM\Soul\Task3Notifications\bin\Debug\net11.0\Task3Notifications.pdb
+D:\ProjectsOfGM\Soul\Task3Notifications\obj\Debug\net11.0\Task3Notifications.GeneratedMSBuildEditorConfig.editorconfig
+D:\ProjectsOfGM\Soul\Task3Notifications\obj\Debug\net11.0\Task3Notifications.AssemblyInfoInputs.cache
+D:\ProjectsOfGM\Soul\Task3Notifications\obj\Debug\net11.0\Task3Notifications.AssemblyInfo.cs
+D:\ProjectsOfGM\Soul\Task3Notifications\obj\Debug\net11.0\Task3Notifications.csproj.CoreCompileInputs.cache
+D:\ProjectsOfGM\Soul\Task3Notifications\obj\Debug\net11.0\Task3Notifications.dll
+D:\ProjectsOfGM\Soul\Task3Notifications\obj\Debug\net11.0\refint\Task3Notifications.dll
+D:\ProjectsOfGM\Soul\Task3Notifications\obj\Debug\net11.0\Task3Notifications.pdb
+D:\ProjectsOfGM\Soul\Task3Notifications\obj\Debug\net11.0\Task3Notifications.genruntimeconfig.cache
+D:\ProjectsOfGM\Soul\Task3Notifications\obj\Debug\net11.0\ref\Task3Notifications.dll
+D:\ProjectsOfGM\Soul\Task3Notifications\obj\Debug\net11.0\Task3Not.EF3FFAFF.Up2Date
